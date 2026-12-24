@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="6" viewBox="0 0 900 6" role="img" aria-label="divider">
+<style>
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" x2="300" spreadMethod="repeat"><stop offset="0" stop-color="#58a6ff"/><stop offset=".33" stop-color="#bc8cff"/><stop offset=".66" stop-color="#ff7b72"/><stop offset="1" stop-color="#58a6ff"/><animate attributeName="x1" values="0;300" dur="3s" repeatCount="indefinite"/><animate attributeName="x2" values="300;600" dur="3s" repeatCount="indefinite"/></linearGradient></defs><rect width="900" height="4" y="1" rx="2" fill="url(#g)"/>
+</svg>
